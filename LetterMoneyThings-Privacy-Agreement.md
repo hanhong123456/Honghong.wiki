@@ -31,4 +31,4 @@ Article 5 dispute resolution and applicable law
 5.2 in case of any dispute between both parties on the content of this agreement or its implementation, both parties shall try their best to settle it through friendly negotiation; If the negotiation fails, either party can bring a lawsuit to the people’s court where the company is located.
 Article 6 other provisions
 6.1 if any provision of this agreement is invalid or unenforceable in whole or in part for any reason, the remaining provisions of this Agreement shall remain valid and binding.
-6.2 the headings in this Agreement are for convenience only and shall not be restricted in the interpretation of this agreement.ng wiki!
+6.2 the headings in this Agreement are for convenience only and shall not be restricted in the interpretation of this agreement.
